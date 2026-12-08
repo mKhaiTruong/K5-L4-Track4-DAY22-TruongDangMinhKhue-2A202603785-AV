@@ -89,6 +89,7 @@ Lỗi nào làm recall giảm mạnh nhất, vì sao:
   - `point_retention`: degraded `< 0.751`, unreliable `< 0.600`
   - `ground_inlier_ratio`: degraded `< 0.281`, unreliable `< 0.230`
   - `fusion_match_rate`: degraded `< 0.558`, unreliable `< 0.558`
+  - Với `fusion_match_rate`, hai ngưỡng chọn trên dev trùng nhau nên tín hiệu này không có vùng `DEGRADED`: khung có tỉ lệ khớp camera dưới 0.558 chuyển thẳng sang `UNRELIABLE`.
 - **Tỉ lệ gắn cờ trên held-out seeds `[3, 4]`** (`DEGRADED` hoặc `UNRELIABLE`):
   - Dữ liệu sạch (`none`): **0.167** (16.7%, toàn bộ là `UNRELIABLE` ở mức hard/khung ít điểm)
   - `noise 0.05`: 0.167 | `noise 0.1`: 0.250 | `noise 0.2`: **1.000**
@@ -144,4 +145,6 @@ Camera ở đây là camera giả lập từ nhãn thật (lạc quan):
 
 ## Ghi nhận hỗ trợ
 
-- Sử dụng trợ lý AI (Antigravity) để hỗ trợ đọc hiểu codebase, triển khai các hàm TODO 1–8 và Bonus C, chạy kiểm thử tự động, tổng hợp số liệu từ các tệp kết quả (`results.json`, `results/*.csv`) và kiểm tra tính nhất quán trước khi nộp bài. Toàn bộ mã nguồn, kết quả chạy thực nghiệm và giải thích trong báo cáo đã được kiểm tra và xác minh bằng `verify.py --rerun`.
+- Dùng Antigravity để hỗ trợ cài đặt TODO 1–8 và Bonus C, tổng hợp số liệu báo cáo.
+- Dùng Claude Code để rà soát code theo docstring, chạy kiểm thử và viết các script `src/av/viz/` để trực quan hoá từng TODO.
+- Tôi đã đọc lại, chạy thử và giải thích được từng bước; số liệu lấy từ `results.json` / `results/*.csv` và đã kiểm bằng `verify.py --rerun`.
