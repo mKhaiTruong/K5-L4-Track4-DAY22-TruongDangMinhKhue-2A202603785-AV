@@ -1,4 +1,4 @@
-# Báo cáo Day 22 · Nhánh AV · Trương Đăng Minh Khuê · 2A202603785
+# Báo cáo Day 22 · Nhánh AV · Trương Đặng Minh Khuê · 2A202603785
 
 Môi trường: Python 3.12.7, numpy 2.5.5, máy AMD64 Family 25 Model 80 (CPU). Lệnh đã chạy: `python run_all.py all`, `python run_all.py select`, `python run_all.py reliability`.
 
